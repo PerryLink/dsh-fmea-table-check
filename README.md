@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-fmea-table-check-hero-zh-dark.webp">
-  <img src="docs/assets/dsh-fmea-table-check-hero-zh-light.webp" width="100%" alt="dsh-fmea-table-check 横幅：左侧是插件名、两行价值说明与页脚；右侧①第 1 行的 RPN 算术——严重度 8 × 频度 4 × 探测度 3 = 96，而表内填报 100，容差 0，差 4；②八条规则本次状态（FM-003 差异、FM-004 与 FM-006 未配置、其余无差异）；③两条输出通道——issues 带行号与栏名，skipped 逐条写明原因，空 issues 不等于没问题">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-fmea-table-check/main/docs/assets/dsh-fmea-table-check-hero-zh-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-fmea-table-check/main/docs/assets/dsh-fmea-table-check-hero-zh-light.webp" width="100%" alt="dsh-fmea-table-check 横幅：左侧是插件名、两行价值说明与页脚；右侧①第 1 行的 RPN 算术——严重度 8 × 频度 4 × 探测度 3 = 96，而表内填报 100，容差 0，差 4；②八条规则本次状态（FM-003 差异、FM-004 与 FM-006 未配置、其余无差异）；③两条输出通道——issues 带行号与栏名，skipped 逐条写明原因，空 issues 不等于没问题">
 </picture>
 
 # dsh-fmea-table-check
@@ -40,7 +40,7 @@ dsh plugin --profile <name> add dsh-fmea-table-check
 
 ## 它是什么
 
-![dsh-fmea-table-check 真实终端运行](docs/assets/dsh-fmea-table-check-demo.gif)
+![dsh-fmea-table-check 真实终端运行](https://raw.githubusercontent.com/PerryLink/dsh-fmea-table-check/main/docs/assets/dsh-fmea-table-check-demo.gif)
 
 *本仓库一次真实运行的动图回放。*
 
@@ -49,8 +49,8 @@ dsh plugin --profile <name> add dsh-fmea-table-check
 它把这些逐条变成「哪一行、哪一栏、差什么」的差异清单，并按严重级汇总；算不出来的检查写进 `skipped`，绝不静默通过。
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-fmea-table-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-fmea-table-check-flow-v5-light.svg" width="100%" alt="dsh-fmea-table-check 结构图：材料（file 或 material，JSON/YAML）与规则包（rules/fmea-table-check.yaml，8 条规则）共同进入四条并行读取面——表头（FM-007）、分析链（FM-001、FM-008）、评分（FM-002、FM-003）、措施（FM-004、FM-005、FM-006），每条规则标出引擎的执行类型与本次状态；底部两条输出通道：issues 带 locator（行/字段）、found、expected、fix 与依据，skipped 逐条写明规则与原因，再由 buildView 投影为 markdown、reportJson 与 issueCount/skippedCount">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-fmea-table-check/main/docs/assets/dsh-fmea-table-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-fmea-table-check/main/docs/assets/dsh-fmea-table-check-flow-v5-light.svg" width="100%" alt="dsh-fmea-table-check 结构图：材料（file 或 material，JSON/YAML）与规则包（rules/fmea-table-check.yaml，8 条规则）共同进入四条并行读取面——表头（FM-007）、分析链（FM-001、FM-008）、评分（FM-002、FM-003）、措施（FM-004、FM-005、FM-006），每条规则标出引擎的执行类型与本次状态；底部两条输出通道：issues 带 locator（行/字段）、found、expected、fix 与依据，skipped 逐条写明规则与原因，再由 buildView 投影为 markdown、reportJson 与 issueCount/skippedCount">
 </picture>
 
 它不判断失效模式是否找全、后果是否分析到位、打分是否恰当、风险是否可接受——那些是分析小组的判断，也正是 FMEA 的价值所在。

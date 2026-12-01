@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-fmea-table-check-hero-en-dark.webp">
-  <img src="docs/assets/dsh-fmea-table-check-hero-en-light.webp" width="100%" alt="dsh-fmea-table-check banner: left, the plugin name, two value lines and the footer; right (1) the RPN arithmetic for row 1 — severity 8 × occurrence 4 × detection 3 = 96 while the sheet says 100, tolerance 0, delta 4; (2) the eight rules' state in this run (FM-003 diff, FM-004 and FM-006 unset, the rest clean); (3) two output channels — issues carry a row and a field, skipped states each reason, and an empty issue list is not a pass">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-fmea-table-check/main/docs/assets/dsh-fmea-table-check-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-fmea-table-check/main/docs/assets/dsh-fmea-table-check-hero-en-light.webp" width="100%" alt="dsh-fmea-table-check banner: left, the plugin name, two value lines and the footer; right (1) the RPN arithmetic for row 1 — severity 8 × occurrence 4 × detection 3 = 96 while the sheet says 100, tolerance 0, delta 4; (2) the eight rules' state in this run (FM-003 diff, FM-004 and FM-006 unset, the rest clean); (3) two output channels — issues carry a row and a field, skipped states each reason, and an empty issue list is not a pass">
 </picture>
 
 # dsh-fmea-table-check
@@ -45,8 +45,8 @@ dsh plugin --profile <name> add dsh-fmea-table-check
 It turns those checks into a row-by-row list of what differs and where, summarised by severity; a check that cannot run is reported in `skipped` and never passes silently.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-fmea-table-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-fmea-table-check-flow-v5-light.svg" width="100%" alt="dsh-fmea-table-check structure: the material (file or material, JSON/YAML) and the rule pack (rules/fmea-table-check.yaml, eight rules) both feed four parallel reading surfaces — header (FM-007), analysis chain (FM-001, FM-008), scores (FM-002, FM-003) and actions (FM-004, FM-005, FM-006); each rule shows the engine's check kind and this run's state; below, two outlets keep issues (locator row/field, found, expected, fix, basis) apart from skipped (rule + reason), and buildView projects them into markdown, reportJson and the counts">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-fmea-table-check/main/docs/assets/dsh-fmea-table-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-fmea-table-check/main/docs/assets/dsh-fmea-table-check-flow-v5-light.svg" width="100%" alt="dsh-fmea-table-check structure: the material (file or material, JSON/YAML) and the rule pack (rules/fmea-table-check.yaml, eight rules) both feed four parallel reading surfaces — header (FM-007), analysis chain (FM-001, FM-008), scores (FM-002, FM-003) and actions (FM-004, FM-005, FM-006); each rule shows the engine's check kind and this run's state; below, two outlets keep issues (locator row/field, found, expected, fix, basis) apart from skipped (rule + reason), and buildView projects them into markdown, reportJson and the counts">
 </picture>
 
 It does not judge whether the failure modes are complete, whether the consequences are analysed far enough, whether the scores are right, or whether the risk is acceptable — those are the study team's judgements, and they are where FMEA's value lies.
@@ -133,7 +133,7 @@ The plugin registers exactly one tool, `fmea_table_check`: it reads a worksheet,
 
 ### Examples
 
-![dsh-fmea-table-check: real terminal run](docs/assets/dsh-fmea-table-check-demo.gif)
+![dsh-fmea-table-check: real terminal run](https://raw.githubusercontent.com/PerryLink/dsh-fmea-table-check/main/docs/assets/dsh-fmea-table-check-demo.gif)
 
 *Animated replay of a real run recorded in this repository.*
 

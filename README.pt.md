@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-fmea-table-check-hero-en-dark.webp">
-  <img src="docs/assets/dsh-fmea-table-check-hero-en-light.webp" width="100%" alt="Banner do dsh-fmea-table-check: à esquerda, o nome, duas linhas de valor e o rodapé; à direita (1) a aritmética do RPN da linha 1 — severidade 8 × ocorrência 4 × deteção 3 = 96 contra os 100 da folha, tolerância 0, diferença 4; (2) o estado das oito regras nesta execução (FM-003 diferença, FM-004 e FM-006 não configuradas, as restantes sem diferença); (3) dois canais de saída — issues com linha e campo, skipped com o motivo, e uma lista de diferenças vazia não é uma aprovação">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-fmea-table-check/main/docs/assets/dsh-fmea-table-check-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-fmea-table-check/main/docs/assets/dsh-fmea-table-check-hero-en-light.webp" width="100%" alt="Banner do dsh-fmea-table-check: à esquerda, o nome, duas linhas de valor e o rodapé; à direita (1) a aritmética do RPN da linha 1 — severidade 8 × ocorrência 4 × deteção 3 = 96 contra os 100 da folha, tolerância 0, diferença 4; (2) o estado das oito regras nesta execução (FM-003 diferença, FM-004 e FM-006 não configuradas, as restantes sem diferença); (3) dois canais de saída — issues com linha e campo, skipped com o motivo, e uma lista de diferenças vazia não é uma aprovação">
 </picture>
 
 # dsh-fmea-table-check
@@ -43,11 +43,11 @@ dsh plugin --profile <name> add dsh-fmea-table-check
 Converte essas verificações numa lista, linha a linha, do que difere e onde, resumida por gravidade; uma verificação que não pode ser executada é reportada em `skipped` e nunca passa em silêncio.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-fmea-table-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-fmea-table-check-flow-v5-light.svg" width="100%" alt="Estrutura do dsh-fmea-table-check: o material (file ou material, JSON/YAML) e o pacote de regras (rules/fmea-table-check.yaml, oito regras) alimentam quatro superfícies de leitura em paralelo — cabeçalho (FM-007), cadeia de análise (FM-001, FM-008), pontuações (FM-002, FM-003) e ações (FM-004, FM-005, FM-006); cada regra indica o tipo de verificação do motor e o estado nesta execução; em baixo, duas saídas separam issues (locator linha/campo, found, expected, fix, basis) de skipped (regra + motivo), e buildView projeta-os em markdown, reportJson e as contagens">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-fmea-table-check/main/docs/assets/dsh-fmea-table-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-fmea-table-check/main/docs/assets/dsh-fmea-table-check-flow-v5-light.svg" width="100%" alt="Estrutura do dsh-fmea-table-check: o material (file ou material, JSON/YAML) e o pacote de regras (rules/fmea-table-check.yaml, oito regras) alimentam quatro superfícies de leitura em paralelo — cabeçalho (FM-007), cadeia de análise (FM-001, FM-008), pontuações (FM-002, FM-003) e ações (FM-004, FM-005, FM-006); cada regra indica o tipo de verificação do motor e o estado nesta execução; em baixo, duas saídas separam issues (locator linha/campo, found, expected, fix, basis) de skipped (regra + motivo), e buildView projeta-os em markdown, reportJson e as contagens">
 </picture>
 
-![dsh-fmea-table-check: execução real de terminal](docs/assets/dsh-fmea-table-check-demo.gif)
+![dsh-fmea-table-check: execução real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-fmea-table-check/main/docs/assets/dsh-fmea-table-check-demo.gif)
 
 *Repetição animada de uma execução real registrada neste repositório.*
 

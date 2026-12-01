@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-fmea-table-check-hero-en-dark.webp">
-  <img src="docs/assets/dsh-fmea-table-check-hero-en-light.webp" width="100%" alt="dsh-fmea-table-check बैनर: बाईं ओर प्लगइन का नाम, दो मूल्य-पंक्तियाँ और फ़ुटर; दाईं ओर (1) पंक्ति 1 का RPN गणित — गंभीरता 8 × आवृत्ति 4 × पहचान 3 = 96, जबकि शीट में 100, सहनशीलता 0, अंतर 4; (2) इस रन में आठ नियमों की स्थिति (FM-003 अंतर, FM-004 और FM-006 अनसेट, शेष स्वच्छ); (3) दो आउटपुट चैनल — issues में पंक्ति और स्तंभ, skipped में कारण, और खाली issues का अर्थ 'सब ठीक' नहीं">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-fmea-table-check/main/docs/assets/dsh-fmea-table-check-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-fmea-table-check/main/docs/assets/dsh-fmea-table-check-hero-en-light.webp" width="100%" alt="dsh-fmea-table-check बैनर: बाईं ओर प्लगइन का नाम, दो मूल्य-पंक्तियाँ और फ़ुटर; दाईं ओर (1) पंक्ति 1 का RPN गणित — गंभीरता 8 × आवृत्ति 4 × पहचान 3 = 96, जबकि शीट में 100, सहनशीलता 0, अंतर 4; (2) इस रन में आठ नियमों की स्थिति (FM-003 अंतर, FM-004 और FM-006 अनसेट, शेष स्वच्छ); (3) दो आउटपुट चैनल — issues में पंक्ति और स्तंभ, skipped में कारण, और खाली issues का अर्थ 'सब ठीक' नहीं">
 </picture>
 
 # dsh-fmea-table-check
@@ -43,11 +43,11 @@ dsh plugin --profile <name> add dsh-fmea-table-check
 यह इन जाँचों को पंक्ति-दर-पंक्ति उस सूची में बदलता है जिसमें लिखा होता है कि क्या अलग है और कहाँ, गंभीरता के अनुसार सारांशित; जो जाँच नहीं चल सकती वह `skipped` में बताई जाती है और कभी चुपचाप पास नहीं होती।
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-fmea-table-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-fmea-table-check-flow-v5-light.svg" width="100%" alt="dsh-fmea-table-check संरचना: सामग्री (file या material, JSON/YAML) और नियम-पैक (rules/fmea-table-check.yaml, आठ नियम) चार समानांतर पठन-सतहों में जाते हैं — शीर्षक (FM-007), विश्लेषण-शृंखला (FM-001, FM-008), अंक (FM-002, FM-003) और कार्रवाई (FM-004, FM-005, FM-006); प्रत्येक नियम के साथ इंजन का जाँच-प्रकार और इस रन की स्थिति; नीचे दो आउटलेट issues (locator पंक्ति/फ़ील्ड, found, expected, fix, basis) को skipped (नियम + कारण) से अलग रखते हैं, और buildView उन्हें markdown, reportJson और गणनाओं में बदलता है">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-fmea-table-check/main/docs/assets/dsh-fmea-table-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-fmea-table-check/main/docs/assets/dsh-fmea-table-check-flow-v5-light.svg" width="100%" alt="dsh-fmea-table-check संरचना: सामग्री (file या material, JSON/YAML) और नियम-पैक (rules/fmea-table-check.yaml, आठ नियम) चार समानांतर पठन-सतहों में जाते हैं — शीर्षक (FM-007), विश्लेषण-शृंखला (FM-001, FM-008), अंक (FM-002, FM-003) और कार्रवाई (FM-004, FM-005, FM-006); प्रत्येक नियम के साथ इंजन का जाँच-प्रकार और इस रन की स्थिति; नीचे दो आउटलेट issues (locator पंक्ति/फ़ील्ड, found, expected, fix, basis) को skipped (नियम + कारण) से अलग रखते हैं, और buildView उन्हें markdown, reportJson और गणनाओं में बदलता है">
 </picture>
 
-![dsh-fmea-table-check का असली टर्मिनल रन](docs/assets/dsh-fmea-table-check-demo.gif)
+![dsh-fmea-table-check का असली टर्मिनल रन](https://raw.githubusercontent.com/PerryLink/dsh-fmea-table-check/main/docs/assets/dsh-fmea-table-check-demo.gif)
 
 *इस रिपॉज़िटरी में दर्ज असली रन का एनिमेटेड रीप्ले।*
 
