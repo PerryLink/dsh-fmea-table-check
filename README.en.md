@@ -7,13 +7,13 @@
 
 # dsh-fmea-table-check
 
-Current version `0.2.13`.
+Current version `0.2.14`.
 
 **Turn an FMEA worksheet into a row-by-row list of what differs and where — the original is never modified, and the conclusion stays with the reviewer.**
 
 A DeepSeek Harness worksheet checker for quality and process engineers: it reads one FMEA sheet with Chinese or English headers, applies eight rules to the analysis chain, score operability, and RPN arithmetic, and lists only the differences it can point to in the material.
 
-Last verified on DeepSeek Harness `dsh-v0.2.3-alpha.1` (2026-11-22).
+Last verified on DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
 
 [Install](#three-step-setup) · [Configuration](#configuration) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
