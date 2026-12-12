@@ -7,13 +7,13 @@
 
 # dsh-fmea-table-check
 
-当前版本 `0.2.14`。
+当前版本 `0.2.15`。
 
 **把一张 FMEA 分析表逐行核成一份「哪一行、哪一栏、差什么」的清单——原件不改，结论留给审核人。**
 
 面向质量与工艺工程师的 DeepSeek Harness 表格核查插件：读入一份中英文表头的 FMEA 工作表，按 8 条规则核对分析链、评分可运算性与 RPN 乘积，只列材料内部能逐条指认的差异。
 
-最近一次核验：DeepSeek Harness `dsh-v0.2.3-alpha.4`（2026-12-05）。
+最近一次核验：DeepSeek Harness `dsh-v0.3.0-alpha.1`（2026-12-12）。
 
 [安装](#三步上手) · [配置](#配置) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 

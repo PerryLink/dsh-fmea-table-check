@@ -11,7 +11,7 @@
 
 Un verificador de hojas para DeepSeek Harness pensado para ingenieros de calidad y de proceso: lee una hoja de FMEA con encabezados en chino o inglés, aplica ocho reglas a la cadena de análisis, a la operabilidad de las puntuaciones y a la aritmética del RPN, y solo enumera las diferencias que puede señalar en el material.
 
-Última verificación: DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
+Última verificación: DeepSeek Harness `dsh-v0.3.0-alpha.1` (2026-12-12).
 
 [Instalar](#instalación-en-tres-pasos) · [Configuración](#configuración) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
