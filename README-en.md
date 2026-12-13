@@ -7,7 +7,7 @@
 
 # dsh-fmea-table-check
 
-Current version `0.2.17`.
+Current version `0.2.18`.
 
 **Turn an FMEA worksheet into a row-by-row list of what differs and where — the original is never modified, and the conclusion stays with the reviewer.**
 
@@ -133,9 +133,9 @@ The plugin registers exactly one tool, `fmea_table_check`: it reads a worksheet,
 
 ### Examples
 
-![dsh-fmea-table-check: real terminal run](https://raw.githubusercontent.com/PerryLink/dsh-fmea-table-check/main/docs/assets/dsh-fmea-table-check-demo.gif)
+![dsh-fmea-table-check: illustrative terminal-output render](https://raw.githubusercontent.com/PerryLink/dsh-fmea-table-check/main/docs/assets/dsh-fmea-table-check-demo.gif)
 
-*Animated replay of a real run recorded in this repository.*
+*Illustrative mockup: animated frames rendered from the real command output in this repository (not a screenshot).*
 
 The finding below is the plugin's real output on its own `FM-003` test fixture, not an illustration. The rule pack does not invent citations, so every finding names the clause it cites and states that the clause text was not obtained this time.
 
