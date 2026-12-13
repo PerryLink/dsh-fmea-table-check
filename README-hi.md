@@ -1,9 +1,8 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-fmea-table-check/main/docs/assets/dsh-fmea-table-check-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-fmea-table-check/main/docs/assets/dsh-fmea-table-check-hero-en-light.webp" width="100%" alt="dsh-fmea-table-check बैनर: बाईं ओर प्लगइन का नाम, दो मूल्य-पंक्तियाँ और फ़ुटर; दाईं ओर (1) पंक्ति 1 का RPN गणित — गंभीरता 8 × आवृत्ति 4 × पहचान 3 = 96, जबकि शीट में 100, सहनशीलता 0, अंतर 4; (2) इस रन में आठ नियमों की स्थिति (FM-003 अंतर, FM-004 और FM-006 अनसेट, शेष स्वच्छ); (3) दो आउटपुट चैनल — issues में पंक्ति और स्तंभ, skipped में कारण, और खाली issues का अर्थ 'सब ठीक' नहीं">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-fmea-table-check/main/docs/assets/dsh-fmea-table-check-tool-card-2026-12-13.png" width="100%" alt="dsh-fmea-table-check का वास्तविक टूल-परिणाम कार्ड: DeepSeek Harness Web UI में fmea_table_check कॉल खुला हुआ, उसके इनपुट आर्ग्युमेंट और आउटपुट जाँच रिपोर्ट के साथ">
+
+<sub>वास्तविक स्क्रीनशॉट (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): <code>fmea_table_check</code> टूल-परिणाम का Web UI रेंडर — इनपुट में कार्यपत्रक का पाथ और आउटपुट में टूल की वास्तविक Markdown जाँच रिपोर्ट। सत्र वास्तविक टूल-आउटपुट से बनाए fixture से लोड हुआ, कोई mockup नहीं।</sub>
 
 # dsh-fmea-table-check
 
@@ -362,7 +361,7 @@ pnpm pack
 | `scripts/` | यांत्रिक गेट (`check-citations`, `check-lockfile-drift`, `check-readme-sync`, `verify-self-contained`) और छवि जनरेटर `gen-readme-assets.py` |
 | `docs/assets/` | README छवियाँ; `dsh-fmea-table-check-hero-{zh,en}-{light,dark}.webp` और `dsh-fmea-table-check-flow-v5-{light,dark}.svg` एसेट स्क्रिप्ट से बनती हैं |
 
-README की छवियाँ [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (स्थानीयकृत हीरो के लिए Pillow, संरचना-आरेख के लिए हाथ से लिखा SVG) से प्रोग्रामेटिक रूप में बनती हैं और सुरक्षित रूप से दोबारा चलाई जा सकती हैं: `python scripts/gen-readme-assets.py`.
+संरचना-आरेख और प्रोग्रामेटिक hero बैनर अब भी [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) से बनते हैं (Pillow स्थानीयकृत hero बनाता है, हाथ से लिखा SVG संरचना-आरेख बनाता है; सुरक्षित रूप से दोबारा चलाई जा सकती हैं: `python scripts/gen-readme-assets.py`); **README का hero अब वास्तविक स्क्रीनशॉट है** — `docs/assets/dsh-fmea-table-check-tool-card-2026-12-13.png`, जिसे DSH v0.3.0-rc.1 Web UI द्वारा वास्तविक टूल-आउटपुट वाले सत्र को रेंडर करने के बाद Playwright से लिया गया; सत्र `00-live/fleet-2026-12-13/assets/toolview-capture/` की पाइपलाइन ने अलग `DSH_HOME` में बनाया (2026-12-13)। पुराने प्रोग्रामेटिक hero बैनर, पुराना फ़्लो डायग्राम और डेमो चित्र बाहरी लिंक के लिए `docs/assets/` में बने रहते हैं।
 
 Topics: `dsh`, `dsh-plugin`, `deepseek-harness`, `deepseek`, `cordis`, `fmea`, `table`
 

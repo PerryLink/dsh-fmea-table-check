@@ -1,9 +1,8 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-fmea-table-check/main/docs/assets/dsh-fmea-table-check-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-fmea-table-check/main/docs/assets/dsh-fmea-table-check-hero-en-light.webp" width="100%" alt="Banner do dsh-fmea-table-check: à esquerda, o nome, duas linhas de valor e o rodapé; à direita (1) a aritmética do RPN da linha 1 — severidade 8 × ocorrência 4 × deteção 3 = 96 contra os 100 da folha, tolerância 0, diferença 4; (2) o estado das oito regras nesta execução (FM-003 diferença, FM-004 e FM-006 não configuradas, as restantes sem diferença); (3) dois canais de saída — issues com linha e campo, skipped com o motivo, e uma lista de diferenças vazia não é uma aprovação">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-fmea-table-check/main/docs/assets/dsh-fmea-table-check-tool-card-2026-12-13.png" width="100%" alt="Cartão real do resultado da ferramenta dsh-fmea-table-check: a chamada fmea_table_check expandida na interface web do DeepSeek Harness, com os argumentos de entrada e o relatório de saída">
+
+<sub>Captura real (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): renderização da interface web do resultado de <code>fmea_table_check</code> — o caminho da folha como entrada e o relatório Markdown real da ferramenta como saída. A sessão é um fixture construído a partir da saída real e carregado pelo host, não um mockup.</sub>
 
 # dsh-fmea-table-check
 
@@ -362,7 +361,7 @@ O plugin é **baseado em dados**: `src/model.ts` declara a forma da tabela e for
 | `scripts/` | Guardas mecânicas (`check-citations`, `check-lockfile-drift`, `check-readme-sync`, `verify-self-contained`) e o gerador de imagens `gen-readme-assets.py` |
 | `docs/assets/` | Imagens do README; `dsh-fmea-table-check-hero-{zh,en}-{light,dark}.webp` e `dsh-fmea-table-check-flow-v5-{light,dark}.svg` são gerados pelo script de ativos |
 
-As imagens do README são geradas programaticamente por [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (Pillow para o banner localizado, SVG escrito à mão para o diagrama de estrutura) e podem ser reexecutadas com segurança: `python scripts/gen-readme-assets.py`.
+O diagrama de estrutura e os banners hero programáticos continuam a ser gerados por [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) (o Pillow desenha o banner hero localizado, um SVG escrito à mão desenha o diagrama de estrutura; podem ser reexecutados com segurança: `python scripts/gen-readme-assets.py`); o **hero do README é agora uma captura real**, `docs/assets/dsh-fmea-table-check-tool-card-2026-12-13.png`, obtida com Playwright depois de a interface web do DSH v0.3.0-rc.1 renderizar uma sessão fixture com a saída real da ferramenta criada pela pipeline em `00-live/fleet-2026-12-13/assets/toolview-capture/` num `DSH_HOME` isolado (2026-12-13). Os banners hero antigos gerados, o diagrama de fluxo de uma só pele e as imagens de demonstração permanecem em `docs/assets/` para ligações externas.
 
 Topics: `dsh`, `dsh-plugin`, `deepseek-harness`, `deepseek`, `cordis`, `fmea`, `table`
 

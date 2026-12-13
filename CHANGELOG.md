@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [0.2.19] - 2026-12-13
+
+### Changed
+
+- Docs: the five-language README hero is now a **real tool-result-card screenshot** instead of an illustrative banner — `docs/assets/dsh-fmea-table-check-tool-card-2026-12-13.png`, captured with Playwright from the live DeepSeek Harness `dsh-v0.3.0-rc.1` Web UI rendering a fixture session whose tool result is this plugin's genuine `fmea_table_check` output (1 warn, 2 checks skipped). `capture.json` and `screenshots.json` record the capture as `real: true` together with the session fixture, generation command, selectors and assertions. Generated banner/flow/demo images stay in docs/assets. No code/API change.
+
 ## [0.2.18] - 2026-12-13
 
 ### Changed

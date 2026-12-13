@@ -1,13 +1,12 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-fmea-table-check/main/docs/assets/dsh-fmea-table-check-hero-zh-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-fmea-table-check/main/docs/assets/dsh-fmea-table-check-hero-zh-light.webp" width="100%" alt="dsh-fmea-table-check 横幅：左侧是插件名、两行价值说明与页脚；右侧①第 1 行的 RPN 算术——严重度 8 × 频度 4 × 探测度 3 = 96，而表内填报 100，容差 0，差 4；②八条规则本次状态（FM-003 差异、FM-004 与 FM-006 未配置、其余无差异）；③两条输出通道——issues 带行号与栏名，skipped 逐条写明原因，空 issues 不等于没问题">
-</picture>
+<img src="https://raw.githubusercontent.com/PerryLink/dsh-fmea-table-check/main/docs/assets/dsh-fmea-table-check-tool-card-2026-12-13.png" width="100%" alt="dsh-fmea-table-check 真实工具结果卡片：DeepSeek Harness Web UI 中 fmea_table_check 工具调用展开后的输入参数与输出核对报告">
+
+<sub>真实截图（2026-12-13，DSH <code>dsh-v0.3.0-rc.1</code>）：Web UI 对 <code>fmea_table_check</code> 工具结果的真实渲染——输入为分析表文件路径，输出为工具真实返回的 Markdown 核对报告。会话由真实工具输出构造成 fixture，再交给宿主读取与渲染，非示意图。</sub>
 
 # dsh-fmea-table-check
 
-当前版本 `0.2.18`。
+当前版本 `0.2.19`。
 
 **把一张 FMEA 分析表逐行核成一份「哪一行、哪一栏、差什么」的清单——原件不改，结论留给审核人。**
 
@@ -364,7 +363,7 @@ pnpm pack
 | `scripts/` | 机械门禁（`check-citations`、`check-lockfile-drift`、`check-readme-sync`、`verify-self-contained`）与配图脚本 `gen-readme-assets.py` |
 | `docs/assets/` | README 配图；`dsh-fmea-table-check-hero-{zh,en}-{light,dark}.webp` 与 `dsh-fmea-table-check-flow-v5-{light,dark}.svg` 由配图脚本生成 |
 
-配图由 [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) 程序化生成（Pillow 画本地化 hero、手写 SVG 画结构图），可重复执行：`python scripts/gen-readme-assets.py`。
+结构图与程序化 hero 横幅仍由 [`scripts/gen-readme-assets.py`](scripts/gen-readme-assets.py) 生成（Pillow 画本地化 hero、手写 SVG 画结构图；可重复执行：`python scripts/gen-readme-assets.py`）；**README 的 hero 已换成真实截图** `docs/assets/dsh-fmea-table-check-tool-card-2026-12-13.png`——由 `00-live/fleet-2026-12-13/assets/toolview-capture/` 的管线在隔离 `DSH_HOME` 中构造真实工具输出会话，再由 DSH v0.3.0-rc.1 Web UI 渲染并 Playwright 截图（2026-12-13）。程序生成的旧 hero 横幅、旧流程图与演示图保留在 `docs/assets/` 供外链使用。
 
 Topics：`dsh`, `dsh-plugin`, `deepseek-harness`, `deepseek`, `cordis`, `fmea`, `table`
 

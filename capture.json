@@ -16,5 +16,47 @@
     "gifSeconds": 4
   },
   "illustrative": true,
-  "illustrativeNote": "Images are illustrative mockups rendered from real command output, not screenshots."
+  "illustrativeNote": "Images under docs/assets labelled illustrative are mockups rendered from real command output. The hero image is now a REAL tool-result-card screenshot captured by the toolview pipeline (00-live/fleet-2026-12-13/assets/toolview-capture/README.md): a fixture session built from the tool's real output, rendered by the live DSH v0.3.0-rc.1 Web UI and captured with Playwright.",
+  "realCaptures": [
+    {
+      "path": "docs/assets/dsh-fmea-table-check-tool-card-2026-12-13.png",
+      "kind": "tool-result-card",
+      "real": true,
+      "illustrative": false,
+      "dsh_version": "dsh-v0.3.0-rc.1",
+      "captured_at": "2026-12-13T12:02:05.533Z",
+      "viewport": "1440x900",
+      "browser": "Chromium headless 149.0.7827.55 via Playwright 1.61.1 (--no-sandbox)",
+      "session_id": "toolview-fmea-20261213",
+      "session_fixture": "00-live/fleet-2026-12-13/assets/toolview-capture/fixtures-g/toolview-fmea-20261213/session.v4.jsonl",
+      "tool": "fmea_table_check",
+      "spec_fixture": "00-live/fleet-2026-12-13/assets/toolview-capture/fixtures-g/spec-dsh-fmea-table-check.json",
+      "session_builder": "make-session.mjs (validate via shipped v4 reader restoreReleasedV4Artifact, then write session.v4.jsonl under an isolated DSH_HOME)",
+      "generation_command": "DSH_HOME=<isolated> dsh web --no-open --port <p>  # then node fixtures-g/scripts/capture-real-g.mjs <token-url-file> fixtures-g/plan-fmea.json",
+      "pipeline_doc": "00-live/fleet-2026-12-13/assets/toolview-capture/README.md",
+      "selectors": {
+        "tool_card": "[data-tool=\"fmea_table_check\"]",
+        "card_state_ok": "[data-tool=\"fmea_table_check\"][data-state=\"ok\"]",
+        "expand_turn_process": "button[data-turn-process]",
+        "expand_tool_group": "button[data-process-activity=\"tools\"]",
+        "expand_card": "[data-tool=\"fmea_table_check\"] [data-disclosure-row]"
+      },
+      "assertions": [
+        "the fixture session declares exactly 1 tool call; the capture targets its single [data-tool=\"fmea_table_check\"] card",
+        "card data-state == \"ok\" (data-variant \"others\")",
+        "card innerText contains \"fmea_table_check\" and the absolute sample path",
+        "output section is the tool's real render() text, starting with \"# dsh-fmea-table-check 检查结果\"",
+        "output contains \"统计：错误 0 · 提示 1 · 参考 0\"",
+        "output contains \"## 差异明细\" and \"### warn（1 条）\"",
+        "output contains \"`FM-001` [第1行 · 字段 failureMode] 第 1 行 failureMode、effect、cause 都为空\"",
+        "output contains \"`FM-004`：规则库未配置 threshold\"",
+        "zero page errors; viewport 1440x900; PNG 104,500 B <= 400 KB"
+      ],
+      "image_sha256": "296f5a85885c31a2417db46625c7197d7eae7e24ed7a60a2607a6043983685b0",
+      "image_bytes": 104500,
+      "alt": "dsh-fmea-table-check real tool-result card: the fmea_table_check call expanded in the DeepSeek Harness Web UI, showing its input arguments and output report",
+      "caption": "Real screenshot: the DSH v0.3.0-rc.1 Web UI rendering the fmea_table_check tool result from a fixture session built with the tool's real output (1 warn · 2 checks skipped). Not a mockup."
+    }
+  ],
+  "heroRealCapture": "docs/assets/dsh-fmea-table-check-tool-card-2026-12-13.png"
 }
