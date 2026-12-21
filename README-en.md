@@ -6,7 +6,7 @@
 
 # dsh-fmea-table-check
 
-Current version `0.2.22`.
+Current version `0.2.23`.
 
 **Turn an FMEA worksheet into a row-by-row list of what differs and where — the original is never modified, and the conclusion stays with the reviewer.**
 
