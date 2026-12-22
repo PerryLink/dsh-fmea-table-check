@@ -1,7 +1,7 @@
 {
   "name": "dsh-fmea-table-check",
   "version": "0.2.23",
-  "description": "FMEA 分析表要素齐备性与风险顺序数一致性核对（按公开的 FMEA 方法标准核对表内自洽，仅提示差异，不作出定性结论）",
+  "description": "FMEA 分析表要素齐备性与 RPN 一致性核对插件：按分析链、严重度/频度/探测度、RPN 乘积与措施闭环定位表内差异。",
   "type": "module",
   "main": "lib/index.mjs",
   "types": "lib/index.d.mts",
@@ -26,6 +26,7 @@
     "rules",
     "CHANGELOG.md",
     "SECURITY.md",
+    "docs/*.md",
     "docs/assets/quickstart.png",
     "samples",
     "TROUBLESHOOTING.md",
