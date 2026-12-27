@@ -5,7 +5,7 @@
 [English](README-en.md)
 
 <!-- automd:compat -->
-DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25` · 纯离线本地只读插件
+DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25 || >=26.13.1` · 纯离线本地只读插件
 <!-- automd:compat -->
 
 <!-- automd:npm-downloads -->
@@ -115,7 +115,7 @@ node samples/quickstart/run.mjs
 ## 兼容性
 
 - **DeepSeek Harness**：`>=0.4.0-rc.1 <0.5.0-0`
-- **Node.js**：`>=24.9.0 <25`（纯 ESM 模块）
+- **Node.js**：`>=24.9.0 <25 || >=26.13.1`（纯 ESM 模块）
 - **参考方法**：GB/T 7826《系统可靠性分析技术 失效模式和影响分析（FMEA）程序》、IEC 60812、AIAG-VDA FMEA 手册
 
 ## 扩展与进阶
