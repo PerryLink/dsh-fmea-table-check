@@ -5,7 +5,7 @@
 [English](README-en.md)
 
 <!-- automd:compat -->
-DeepSeek Harness `>=0.4.0-alpha.1 <0.5.0-0` · Node `>=24.9.0 <25` · 纯离线本地只读插件
+DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25` · 纯离线本地只读插件
 <!-- automd:compat -->
 
 <!-- automd:npm-downloads -->
@@ -60,6 +60,11 @@ node samples/quickstart/run.mjs
 请用 fmea_table_check 核对 samples/quickstart/input/FM-001-unsafe.json 这份 FMEA 分析表。
 ```
 
+
+### 从 DSH Desktop 市场安装
+
+所有 PerryLink 插件均可在 DSH Desktop 内置市场中浏览：**市场 → 来源 → 添加来源 → 粘贴** `https://perrylink-dsh-catalog.perrylink.workers.dev/catalog-source.json` **→ 选中**。安装仍需通过市场的 npm 身份校验与你的确认。
+
 ## 核心能力
 
 - **8 条数据驱动 FMEA 规则（`FM-001`–`FM-008`）**：覆盖失效链齐备性、严重度正数校验、RPN 乘积算术（`severity × occurrence × detection`，容差 `0`）、高风险措施触发（`FM-004`）、措施责任人与期限闭环（`FM-005`）、措施状态口径（`FM-006`）、表头分析对象声明与占位符排查。
@@ -109,7 +114,7 @@ node samples/quickstart/run.mjs
 
 ## 兼容性
 
-- **DeepSeek Harness**：`>=0.4.0-alpha.1 <0.5.0-0`
+- **DeepSeek Harness**：`>=0.4.0-rc.1 <0.5.0-0`
 - **Node.js**：`>=24.9.0 <25`（纯 ESM 模块）
 - **参考方法**：GB/T 7826《系统可靠性分析技术 失效模式和影响分析（FMEA）程序》、IEC 60812、AIAG-VDA FMEA 手册
 
