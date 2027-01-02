@@ -1,6 +1,7 @@
 {
   "meta": {
     "title": "FMEA table check",
-    "description": "Turn an FMEA worksheet into a row-by-row list of what differs and where — the original is never modified, and the conclusion stays with the reviewer."
+    "description": "Turn an FMEA worksheet into a row-by-row list of what differs and where — the original is never modified, and the conclusion stays with the reviewer.",
+    "detail": "docs/MARKET-en.md"
   }
 }
